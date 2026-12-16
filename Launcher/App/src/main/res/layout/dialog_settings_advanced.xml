@@ -43,7 +43,7 @@
             android:layout_height="wrap_content"
             android:text="@string/advanced_interface" />
 
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/reduceMotionSwitch"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -61,7 +61,7 @@
             android:gravity="clip_vertical|center_vertical"
             android:orientation="horizontal">
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/longPressEditSwitch"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
@@ -83,7 +83,7 @@
             android:orientation="horizontal"
             tools:layout_marginTop="10dp">
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/showPlaytimesSwitch"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -93,7 +93,7 @@
                 android:tooltipText="@string/show_playtimes_desc"
                 tools:ignore="UnusedAttribute,UseSwitchCompatOrMaterialXml" />
 
-            <com.threethan.launchercore.view.LcButton
+            <yure.nip.launchercore.view.LcButton
                 android:id="@+id/openUsageSettings"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -123,7 +123,7 @@
                 android:paddingEnd="10dp"
                 tools:ignore="RtlSymmetry">
 
-                <com.threethan.launchercore.view.LcText
+                <yure.nip.launchercore.view.LcText
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
@@ -147,7 +147,7 @@
 
             </LinearLayout>
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/alphaClampSwitch"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -158,7 +158,7 @@
                 android:visibility="gone"
                 tools:ignore="UnusedAttribute" />
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/alphaPreserveSwitch"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -216,7 +216,7 @@
             android:layout_height="wrap_content"
             android:text="@string/advanced_reset" />
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:id="@+id/clearLabelButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -234,7 +234,7 @@
             android:baselineAligned="false"
             android:orientation="horizontal">
 
-            <com.threethan.launchercore.view.LcButton
+            <yure.nip.launchercore.view.LcButton
                 android:id="@+id/groupDefaultsInfoButton"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -243,7 +243,7 @@
                 android:drawableEnd="@drawable/ic_dialog"
                 android:text="@string/group_defaults_button" />
 
-            <com.threethan.launchercore.view.LcButton
+            <yure.nip.launchercore.view.LcButton
                 android:id="@+id/iconSettingsButton"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -255,7 +255,7 @@
 
         </LinearLayout>
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:id="@+id/fullyCloseButton"
             android:layout_width="match_parent"
             android:layout_height="39dp"
@@ -266,7 +266,7 @@
             android:tooltipText="@string/close_fully_desc"
             tools:ignore="UnusedAttribute"/>
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:visibility="gone"
             android:id="@+id/forceCrashButton"
             android:layout_width="match_parent"
@@ -289,7 +289,7 @@
             android:baselineAligned="false"
             android:orientation="horizontal">
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/bannerVrSwitch"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -299,7 +299,7 @@
                 android:text="@string/apps_vr"
                 tools:ignore="UseSwitchCompatOrMaterialXml" />
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/bannerPanelSwitch"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -310,7 +310,7 @@
                 android:text="@string/apps_panel"
                 tools:ignore="UseSwitchCompatOrMaterialXml" />
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/bannerTvSwitch"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -333,7 +333,7 @@
             android:orientation="horizontal"
             android:padding="0dp">
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/bannerPhoneSwitch"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -343,7 +343,7 @@
                 android:text="@string/apps_phone"
                 tools:ignore="UseSwitchCompatOrMaterialXml" />
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/bannerWebsiteSwitch"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -361,14 +361,14 @@
             android:layout_height="wrap_content"
             android:text="@string/disp_name" />
 
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/namesSquareSwitch"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/lc_bkg_button_top"
             android:text="@string/app_name_icon" />
 
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/namesBannerSwitch"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -418,7 +418,7 @@
             android:layout_height="wrap_content"
             android:text="@string/advanced_search" />
 
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/searchWebSwitch"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -426,7 +426,7 @@
             android:text="@string/search_web"
             tools:ignore="UseSwitchCompatOrMaterialXml" />
 
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/searchHiddenSwitch"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -448,7 +448,7 @@
             android:orientation="horizontal"
             android:visibility="visible">
 
-            <com.threethan.launchercore.view.LcButton
+            <yure.nip.launchercore.view.LcButton
                 android:id="@+id/saveSettingsButton"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
@@ -459,7 +459,7 @@
                 android:tooltipText="@string/tip_save_settings"
                 tools:ignore="UnusedAttribute" />
 
-            <com.threethan.launchercore.view.LcButton
+            <yure.nip.launchercore.view.LcButton
                 android:id="@+id/loadSettingsButton"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -481,7 +481,7 @@
             android:orientation="horizontal"
             android:visibility="visible">
 
-            <com.threethan.launchercore.view.LcButton
+            <yure.nip.launchercore.view.LcButton
                 android:id="@+id/saveGroupingsButton"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -492,7 +492,7 @@
                 android:tooltipText="@string/tip_save_settings"
                 tools:ignore="UnusedAttribute" />
 
-            <com.threethan.launchercore.view.LcButton
+            <yure.nip.launchercore.view.LcButton
                 android:id="@+id/loadGroupingsButton"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"

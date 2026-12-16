@@ -7,7 +7,7 @@
     android:orientation="vertical"
     tools:showIn="@layout/dialog_addons_vr_navigator">
 
-    <com.threethan.launchercore.view.LcSwitch
+    <yure.nip.launchercore.view.LcSwitch
         android:id="@+id/variantSwitch"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -16,7 +16,7 @@
         android:background="@drawable/lc_bkg_button_top"
         android:text="@string/shortcuts_open_this_variant">
 
-    </com.threethan.launchercore.view.LcSwitch>
+    </yure.nip.launchercore.view.LcSwitch>
 
     <TextView
         style="@style/SettingsText"

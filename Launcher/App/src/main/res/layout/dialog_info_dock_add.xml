@@ -61,7 +61,7 @@
         android:text="@string/addons_dock_section_2_below"
         android:textColor="@android:color/white" />
 
-    <com.threethan.launchercore.view.LcButton
+    <yure.nip.launchercore.view.LcButton
         android:layout_marginTop="10dp"
         android:id="@+id/dismissButton"
         android:layout_width="match_parent"

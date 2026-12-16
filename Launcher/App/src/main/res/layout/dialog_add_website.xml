@@ -164,7 +164,7 @@
             android:textColor="#A0FFFFFF"
             android:gravity="center_vertical"
             tools:ignore="HardcodedText" />
-        <com.threethan.launcher.activity.view.EditTextWatched
+        <yure.nip.launcher.activity.view.EditTextWatched
             android:id="@+id/appUrl"
             android:layout_width="match_parent"
             android:layout_height="40sp"
@@ -216,16 +216,16 @@
         android:gravity="end"
         android:orientation="horizontal">
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:id="@+id/cancel"
             android:layout_width="125dp"
             android:layout_height="match_parent"
             android:layout_marginEnd="10dp"
             android:text="@string/cancel">
 
-        </com.threethan.launchercore.view.LcButton>
+        </yure.nip.launchercore.view.LcButton>
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:id="@+id/install"
             android:layout_width="match_parent"
             android:layout_height="match_parent"

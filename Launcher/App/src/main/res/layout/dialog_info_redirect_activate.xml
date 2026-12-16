@@ -55,7 +55,7 @@
         android:textColor="@android:color/white" />
 
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:id="@+id/openAccessibilitySettings"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -87,7 +87,7 @@
                 android:text="@string/service_info_section_3_content"
                 android:textColor="@android:color/white" />
 
-            <com.threethan.launchercore.view.LcButton
+            <yure.nip.launchercore.view.LcButton
                 android:id="@+id/openAppInfo"
                 android:layout_width="match_parent"
                 android:layout_height="30dp"
@@ -100,7 +100,7 @@
             android:layout_width="wrap_content"
             android:layout_height="0dp"
             android:layout_weight="1"/>
-    <com.threethan.launchercore.view.LcButton
+    <yure.nip.launchercore.view.LcButton
         android:layout_marginTop="10dp"
         android:id="@+id/dismissButton"
         android:layout_width="match_parent"

@@ -65,7 +65,7 @@
             android:layout_width="match_parent"
             android:layout_height="100dp" />
 
-        <com.threethan.launcher.activity.view.WidthAdaptiveLinearLayout
+        <yure.nip.launcher.activity.view.WidthAdaptiveLinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
@@ -74,7 +74,7 @@
             app:childMargin="10dp"
             app:widthThreshold="400dp">
 
-            <com.threethan.launchercore.view.LcButton
+            <yure.nip.launchercore.view.LcButton
                 android:layout_weight="1"
                 android:id="@+id/updateButton"
                 style="@style/buttonHighlight"
@@ -87,7 +87,7 @@
                 tools:ignore="UnusedAttribute"
                 tools:visibility="visible" />
 
-            <com.threethan.launchercore.view.LcButton
+            <yure.nip.launchercore.view.LcButton
                 android:layout_weight="1"
                 android:id="@+id/notifyUpdateButton"
                 android:layout_width="0dp"
@@ -97,7 +97,7 @@
                 android:visibility="gone"
                 tools:ignore="UnusedAttribute"
                 tools:visibility="visible" />
-        </com.threethan.launcher.activity.view.WidthAdaptiveLinearLayout>
+        </yure.nip.launcher.activity.view.WidthAdaptiveLinearLayout>
 
         <FrameLayout
             android:layout_width="match_parent"
@@ -111,7 +111,7 @@
                 android:paddingTop="0dp"
                 android:text="@string/behavior_header" />
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/multitaskSwitch"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -150,7 +150,7 @@
                 android:clipToPadding="false"
                 android:orientation="horizontal">
 
-                <com.threethan.launchercore.view.LcSwitch
+                <yure.nip.launchercore.view.LcSwitch
                     android:id="@+id/editModeSwitch"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
@@ -163,7 +163,7 @@
                     android:tooltipText="@string/edit_mode_tip"
                     tools:ignore="UnusedAttribute" />
 
-                <com.threethan.launchercore.view.LcButton
+                <yure.nip.launchercore.view.LcButton
                     android:id="@+id/addWebsiteButton"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
@@ -175,9 +175,9 @@
                     android:text="@string/add_website"
                     android:visibility="gone">
 
-                </com.threethan.launchercore.view.LcButton>
+                </yure.nip.launchercore.view.LcButton>
 
-                <com.threethan.launchercore.view.LcButton
+                <yure.nip.launchercore.view.LcButton
                     android:id="@+id/addonsButton"
                     style="@style/buttonHighlight"
                     android:layout_width="0dp"
@@ -234,7 +234,7 @@
 
 
         </LinearLayout>
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/forceUntranslatedSwitch"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -256,7 +256,7 @@
                 android:layout_height="wrap_content"
                 android:text="@string/background_header" />
 
-            <com.threethan.launchercore.view.LcSwitch
+            <yure.nip.launchercore.view.LcSwitch
                 android:id="@+id/darkModeSwitch"
                 android:layout_width="150dp"
                 android:layout_height="wrap_content"
@@ -428,7 +428,7 @@
             android:layout_marginTop="8dp"
             >
 
-            <com.threethan.launchercore.view.LcToggleButton
+            <yure.nip.launchercore.view.LcToggleButton
                 android:id="@+id/iconHorizontalSwitch"
                 android:layout_width="65dp"
                 android:layout_height="match_parent"
@@ -440,7 +440,7 @@
                 android:textOff=''
                 android:textOn=''
                 android:tooltipText="@string/icon_horizontal_tip" />
-            <com.threethan.launcher.activity.view.WidthAdaptiveLinearLayout
+            <yure.nip.launcher.activity.view.WidthAdaptiveLinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/lc_bkg_button_section"
@@ -451,7 +451,7 @@
                 app:childMargin="2dp"
                 app:widthThreshold="-1dp">
 
-                <com.threethan.launcher.activity.view.LcSliderLinearLayout
+                <yure.nip.launcher.activity.view.LcSliderLinearLayout
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
@@ -485,11 +485,11 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:src="@drawable/ic_icon_scale_h" />
-                </com.threethan.launcher.activity.view.LcSliderLinearLayout>
+                </yure.nip.launcher.activity.view.LcSliderLinearLayout>
 
 
 
-            <com.threethan.launcher.activity.view.LcSliderLinearLayout
+            <yure.nip.launcher.activity.view.LcSliderLinearLayout
                 android:paddingHorizontal="5dp"
                 android:gravity="center"
                 android:layout_width="0dp"
@@ -523,8 +523,8 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:src="@drawable/ic_icon_margin_h"/>
-            </com.threethan.launcher.activity.view.LcSliderLinearLayout>
-                <com.threethan.launcher.activity.view.LcSliderLinearLayout
+            </yure.nip.launcher.activity.view.LcSliderLinearLayout>
+                <yure.nip.launcher.activity.view.LcSliderLinearLayout
                     android:paddingHorizontal="5dp"
                     android:layout_width="0dp"
                     android:layout_height="39dp"
@@ -557,8 +557,8 @@
                         android:layout_height="wrap_content"
                         android:src="@drawable/ic_icon_corner_h"/>
 
-                </com.threethan.launcher.activity.view.LcSliderLinearLayout>
-        </com.threethan.launcher.activity.view.WidthAdaptiveLinearLayout>
+                </yure.nip.launcher.activity.view.LcSliderLinearLayout>
+        </yure.nip.launcher.activity.view.WidthAdaptiveLinearLayout>
         </LinearLayout>
 
         <TextView
@@ -573,7 +573,7 @@
             android:baselineAligned="false"
             android:orientation="horizontal">
 
-            <com.threethan.launcher.activity.view.WidthAdaptiveLinearLayout
+            <yure.nip.launcher.activity.view.WidthAdaptiveLinearLayout
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="8dp"
@@ -586,7 +586,7 @@
                 app:widthThreshold="300dp"
                 tools:ignore="UnusedAttribute">
 
-                <com.threethan.launchercore.view.LcButton
+                <yure.nip.launchercore.view.LcButton
                     android:id="@+id/editTopBarButton"
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
@@ -595,7 +595,7 @@
                     android:drawableEnd="@drawable/ic_dialog"
                     android:text="@string/customize_top_bar" />
 
-                <com.threethan.launchercore.view.LcButton
+                <yure.nip.launchercore.view.LcButton
                     android:id="@+id/advancedSettingsButton"
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
@@ -603,13 +603,13 @@
                     android:background="@drawable/lc_bkg_button_middle"
                     android:drawableEnd="@drawable/ic_dialog"
                     android:text="@string/advanced_header" />
-            </com.threethan.launcher.activity.view.WidthAdaptiveLinearLayout>
+            </yure.nip.launcher.activity.view.WidthAdaptiveLinearLayout>
 
             <FrameLayout
                 android:layout_width="54dp"
                 android:layout_height="match_parent">
 
-                <com.threethan.launchercore.view.LcText
+                <yure.nip.launchercore.view.LcText
                     android:id="@+id/refreshButton"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
@@ -625,7 +625,7 @@
             </FrameLayout>
         </LinearLayout>
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:id="@+id/manageVariantsButton"
             android:layout_width="match_parent"
             android:layout_height="39dp"

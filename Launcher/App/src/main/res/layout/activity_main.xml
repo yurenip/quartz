@@ -5,11 +5,11 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <com.threethan.launcher.activity.view.LauncherAppListContainer
+    <yure.nip.launcher.activity.view.LauncherAppListContainer
         android:id="@+id/appsContainer"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
-        <com.threethan.launcher.activity.view.ExtendedRecyclerView
+        <yure.nip.launcher.activity.view.ExtendedRecyclerView
             android:id="@+id/apps"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -17,10 +17,10 @@
             android:overScrollMode="never"
             android:fadingEdgeLength="15dp"
             android:scrollbars="none" />
-    </com.threethan.launcher.activity.view.LauncherAppListContainer>
+    </yure.nip.launcher.activity.view.LauncherAppListContainer>
 
 
-    <com.threethan.launcher.activity.view.TopGradientBlurView
+    <yure.nip.launcher.activity.view.TopGradientBlurView
         android:id="@+id/topGradient"
         android:layout_width="match_parent"
         android:layout_height="80dp"
@@ -30,7 +30,7 @@
         android:clipChildren="false"
         />
 
-    <com.threethan.launchercore.view.LcBlurMaskFrame
+    <yure.nip.launchercore.view.LcBlurMaskFrame
         android:id="@+id/topBarLayout"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -63,7 +63,7 @@
                 android:clipChildren="false"
                 android:clipToPadding="false">
 
-                <com.threethan.launchercore.view.LcBlurViewPill
+                <yure.nip.launchercore.view.LcBlurViewPill
                     android:id="@+id/blurViewGroups"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -88,7 +88,7 @@
                         android:padding="0dp"
                         android:visibility="gone" />
 
-                </com.threethan.launchercore.view.LcBlurViewPill>
+                </yure.nip.launchercore.view.LcBlurViewPill>
             </FrameLayout>
 
             <LinearLayout
@@ -101,7 +101,7 @@
 
 
 
-                    <com.threethan.launchercore.view.LcBlurViewPill
+                    <yure.nip.launchercore.view.LcBlurViewPill
                         android:id="@+id/blurViewStatus"
                         android:layout_width="wrap_content"
                         android:layout_height="40dp"
@@ -112,7 +112,7 @@
                         android:background="@drawable/bkg_blur_view">
 
                         <include layout="@layout/activity_main_status_widget" />
-                    </com.threethan.launchercore.view.LcBlurViewPill>
+                    </yure.nip.launchercore.view.LcBlurViewPill>
 
                 <FrameLayout
                     android:id="@+id/groupsContainerWideWindow"
@@ -122,7 +122,7 @@
                     android:clipToPadding="false"
                     android:clipChildren="false"
                     android:layout_gravity="center"/>
-                <com.threethan.launchercore.view.LcBlurViewPill
+                <yure.nip.launchercore.view.LcBlurViewPill
                     android:id="@+id/blurViewSortIcon"
                     android:layout_width="40dp"
                     android:layout_height="40dp"
@@ -135,7 +135,7 @@
                     android:visibility="gone"
                     tools:visibility="visible">
 
-                    <com.threethan.launcher.activity.view.SortCycler
+                    <yure.nip.launcher.activity.view.SortCycler
                         android:id="@+id/sortCycler"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
@@ -145,9 +145,9 @@
                         android:scaleType="centerCrop"
                         android:src="@drawable/ic_sort_standard"
                         tools:ignore="ImageContrastCheck" />
-                </com.threethan.launchercore.view.LcBlurViewPill>
+                </yure.nip.launchercore.view.LcBlurViewPill>
 
-                <com.threethan.launchercore.view.LcBlurViewPill
+                <yure.nip.launchercore.view.LcBlurViewPill
                     android:id="@+id/blurViewSearchIcon"
                     android:layout_width="40dp"
                     android:layout_height="40dp"
@@ -160,7 +160,7 @@
                     android:nextFocusUp="@id/blurViewSearchIcon"
                     android:visibility="visible">
 
-                    <com.threethan.launcher.activity.view.status.StatusAdaptableImageView
+                    <yure.nip.launcher.activity.view.status.StatusAdaptableImageView
                         android:id="@+id/searchIcon"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
@@ -174,8 +174,8 @@
                         tools:layout_editor_absoluteX="297dp"
                         tools:layout_editor_absoluteY="22dp" />
 
-                </com.threethan.launchercore.view.LcBlurViewPill>
-                <com.threethan.launchercore.view.LcBlurViewPill
+                </yure.nip.launchercore.view.LcBlurViewPill>
+                <yure.nip.launchercore.view.LcBlurViewPill
                     android:id="@+id/blurViewSettingsIcon"
                     android:layout_width="40dp"
                     android:layout_height="40dp"
@@ -188,7 +188,7 @@
                     android:nextFocusUp="@id/blurViewSettingsIcon"
                     android:visibility="visible">
 
-                    <com.threethan.launcher.activity.view.status.StatusAdaptableImageView
+                    <yure.nip.launcher.activity.view.status.StatusAdaptableImageView
                         android:id="@+id/settingsIcon"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
@@ -197,12 +197,12 @@
                         android:scaleType="centerCrop"
                         android:src="@drawable/ic_config"
                         tools:ignore="ImageContrastCheck" />
-                </com.threethan.launchercore.view.LcBlurViewPill>
+                </yure.nip.launchercore.view.LcBlurViewPill>
             </LinearLayout>
 
         </LinearLayout>
 
-    </com.threethan.launchercore.view.LcBlurMaskFrame>
+    </yure.nip.launchercore.view.LcBlurMaskFrame>
 
     <FrameLayout
         android:id="@+id/searchBarContainer"
@@ -210,7 +210,7 @@
         android:layout_height="wrap_content"
         tools:visibility="visible">
 
-        <com.threethan.launchercore.view.LcBlurViewPill
+        <yure.nip.launchercore.view.LcBlurViewPill
             android:id="@+id/blurViewSearchBar"
             android:layout_width="match_parent"
             android:layout_height="40dp"
@@ -228,7 +228,7 @@
                 android:layout_height="match_parent"
                 android:orientation="horizontal">
 
-                <com.threethan.launcher.activity.view.status.StatusAdaptableImageView
+                <yure.nip.launcher.activity.view.status.StatusAdaptableImageView
                     android:id="@+id/searchHintIcon"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -237,7 +237,7 @@
                     android:paddingEnd="1dp"
                     android:src="@drawable/ic_search" />
 
-                <com.threethan.launcher.activity.view.status.StatusAdaptableEditTextWatched
+                <yure.nip.launcher.activity.view.status.StatusAdaptableEditTextWatched
                     android:id="@+id/searchText"
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
@@ -256,7 +256,7 @@
                     android:singleLine="true" />
 
 
-                <com.threethan.launcher.activity.view.status.StatusAdaptableImageView
+                <yure.nip.launcher.activity.view.status.StatusAdaptableImageView
                     android:id="@+id/searchCancelIcon"
                     android:layout_width="40dp"
                     android:layout_height="match_parent"
@@ -270,7 +270,7 @@
                     tools:ignore="ImageContrastCheck" />
             </LinearLayout>
 
-        </com.threethan.launchercore.view.LcBlurViewPill>
+        </yure.nip.launchercore.view.LcBlurViewPill>
     </FrameLayout>
 
     <include layout="@layout/activity_main_edit_footer" />

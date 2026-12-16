@@ -11,18 +11,18 @@
     android:focusable="true">
 
 
-    <com.threethan.launchercore.view.LcContainerView
+    <yure.nip.launchercore.view.LcContainerView
         android:layout_margin="20dp"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
-        <com.threethan.launcher.activity.view.LauncherAppImageView
+        <yure.nip.launcher.activity.view.LauncherAppImageView
             android:id="@+id/itemImage"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:background="@drawable/bkg_app"
             android:elevation="3dp"
             android:scaleType="centerCrop" />
-    </com.threethan.launchercore.view.LcContainerView>
+    </yure.nip.launchercore.view.LcContainerView>
 
     <Button
         android:id="@+id/moreButton"

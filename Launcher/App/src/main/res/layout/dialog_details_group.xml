@@ -69,7 +69,7 @@
         android:layout_height="wrap_content"
         android:orientation="horizontal">
 
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/defaultVrSwitch"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -79,7 +79,7 @@
             android:text="@string/apps_vr"
             tools:ignore="UseSwitchCompatOrMaterialXml" />
 
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/defaultPanelSwitch"
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -90,7 +90,7 @@
             android:text="@string/apps_panel"
             tools:ignore="UseSwitchCompatOrMaterialXml" />
 
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/defaultTvSwitch"
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -111,7 +111,7 @@
         android:baselineAligned="false"
         android:orientation="horizontal">
 
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/defaultPhoneSwitch"
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -121,7 +121,7 @@
             android:text="@string/apps_phone"
             tools:ignore="UseSwitchCompatOrMaterialXml" />
 
-        <com.threethan.launchercore.view.LcSwitch
+        <yure.nip.launchercore.view.LcSwitch
             android:id="@+id/defaultWebsiteSwitch"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -133,7 +133,7 @@
             tools:ignore="UseSwitchCompatOrMaterialXml" />
     </LinearLayout>
 
-    <com.threethan.launchercore.view.LcButton
+    <yure.nip.launchercore.view.LcButton
         android:id="@+id/install"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

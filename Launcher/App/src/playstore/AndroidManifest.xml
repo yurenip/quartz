@@ -18,7 +18,7 @@
             tools:node="remove"/>
         <!--suppress AndroidDomInspection -->
         <provider
-            android:name="com.threethan.launcher.provider.QuestAppMenuProvider"
+            android:name="yure.nip.launcher.provider.QuestAppMenuProvider"
             tools:node="remove"/>
         <!--suppress AndroidDomInspection -->
         <provider
@@ -29,7 +29,7 @@
             tools:node="remove"/>
         <!--suppress AndroidDomInspection -->
         <provider
-            android:name="com.threethan.launcher.provider.QuestAppMenuProvider"
+            android:name="yure.nip.launcher.provider.QuestAppMenuProvider"
             tools:node="remove"/>
     </application>
 </manifest>
