@@ -36,7 +36,7 @@
             android:text="@string/tuner_info_tagline"
             android:textSize="24sp" />
 
-        <com.threethan.launcher.activity.view.FocusableViewFlinger
+        <yure.nip.launcher.activity.view.FocusableViewFlinger
             android:id="@+id/imageBanner"
             android:layout_width="750dp"
             android:layout_height="200dp"
@@ -60,7 +60,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:src="@drawable/tuner_info_header_c" />
-        </com.threethan.launcher.activity.view.FocusableViewFlinger>
+        </yure.nip.launcher.activity.view.FocusableViewFlinger>
 
         <TextView
             android:layout_width="match_parent"

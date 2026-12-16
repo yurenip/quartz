@@ -58,7 +58,7 @@
                     <include layout="@layout/activity_main_status_widget" />
                 </FrameLayout>
 
-                <com.threethan.launchercore.view.LcSwitch
+                <yure.nip.launchercore.view.LcSwitch
                     android:id="@+id/toggle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -110,7 +110,7 @@
                             tools:ignore="RtlSymmetry" />
                     </LinearLayout>
 
-                    <com.threethan.launchercore.view.LcSwitch
+                    <yure.nip.launchercore.view.LcSwitch
                         android:id="@+id/toggle"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -130,7 +130,7 @@
                     android:layout_marginTop="2dp"
                     android:paddingTop="0dp"
                     >
-                    <com.threethan.launchercore.view.LcSwitch
+                    <yure.nip.launchercore.view.LcSwitch
                         android:id="@+id/toggle"
                         android:minWidth="166dp"
                         android:layout_width="wrap_content"
@@ -169,7 +169,7 @@
                         android:src="@drawable/ic_sort_standard" />
                 </FrameLayout>
 
-                <com.threethan.launchercore.view.LcSwitch
+                <yure.nip.launchercore.view.LcSwitch
                     android:id="@+id/toggle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -203,7 +203,7 @@
                         android:src="@drawable/ic_search_button" />
                 </FrameLayout>
 
-                <com.threethan.launchercore.view.LcSwitch
+                <yure.nip.launchercore.view.LcSwitch
                     android:id="@+id/toggle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -238,7 +238,7 @@
                         android:src="@drawable/ic_config" />
                 </FrameLayout>
 
-                <com.threethan.launchercore.view.LcSwitch
+                <yure.nip.launchercore.view.LcSwitch
                     android:id="@+id/toggle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"

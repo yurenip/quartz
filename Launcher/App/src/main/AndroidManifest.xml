@@ -60,11 +60,11 @@
                 android:resource="@xml/file_paths" />
         </provider>
         <!-- Required for session-based installation -->
-        <receiver android:name=".updater.InstallReceiver" android:exported="false"/>
+        <receiver android:name="yure.nip.launcher.updater.InstallReceiver" android:exported="false"/>
 
         <!-- Main activity -->
         <activity
-            android:name="com.threethan.LightningLauncher"
+            android:name="yure.nip.Quartz"
             android:configChanges="density|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|uiMode"
             android:windowSoftInputMode="adjustNothing"
             android:resizeableActivity="true"
@@ -107,14 +107,14 @@
         </activity>
 
         <provider
-            android:name=".provider.ShortcutStateProvider"
-            android:authorities="com.threethan.launcher.shortcutStateProvider"
+            android:name="yure.nip.launcher.provider.ShortcutStateProvider"
+            android:authorities="yure.nip.launcher.shortcutStateProvider"
             android:exported="true"
             android:grantUriPermissions="true"
             tools:ignore="ExportedContentProvider" />
 
         <!-- Custom Sizes -->
-        <activity android:name=".activity.chainload.ChainLoadActivityPhone"
+        <activity android:name="yure.nip.launcher.activity.chainload.ChainLoadActivityPhone"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
             android:exported="true"
             android:launchMode="singleInstancePerTask"
@@ -127,7 +127,7 @@
             <meta-data android:name="com.oculus.vrshell.free_resizing_limits" android:value="300,2000,500,1000"/>
             <meta-data android:name="com.oculus.vrdesktop.control_bar_config" android:value="{'show_title':false, 'use_activity_label':true}"/>
         </activity>
-        <activity android:name=".activity.chainload.ChainLoadActivitySmall"
+        <activity android:name="yure.nip.launcher.activity.chainload.ChainLoadActivitySmall"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
             android:exported="true"
             android:launchMode="singleInstancePerTask"
@@ -140,7 +140,7 @@
             <meta-data android:name="com.oculus.vrshell.free_resizing_limits" android:value="300,2000,500,1000"/>
             <meta-data android:name="com.oculus.vrdesktop.control_bar_config" android:value="{'show_title':false, 'use_activity_label':true}"/>
         </activity>
-        <activity android:name=".activity.chainload.ChainLoadActivity"
+        <activity android:name="yure.nip.launcher.activity.chainload.ChainLoadActivity"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
             android:exported="true"
             android:launchMode="singleInstancePerTask"
@@ -153,7 +153,7 @@
             <meta-data android:name="com.oculus.vrshell.free_resizing_limits" android:value="300,2000,500,1000"/>
             <meta-data android:name="com.oculus.vrdesktop.control_bar_config" android:value="{'show_title':false, 'use_activity_label':true}"/>
         </activity>
-        <activity android:name=".activity.chainload.ChainLoadActivityLarge"
+        <activity android:name="yure.nip.launcher.activity.chainload.ChainLoadActivityLarge"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
             android:exported="true"
             android:launchMode="singleInstancePerTask"
@@ -166,7 +166,7 @@
             <meta-data android:name="com.oculus.vrshell.free_resizing_limits" android:value="300,2000,500,1000"/>
             <meta-data android:name="com.oculus.vrdesktop.control_bar_config" android:value="{'show_title':false, 'use_activity_label':true}"/>
         </activity>
-        <activity android:name=".activity.chainload.ChainLoadActivityHuge"
+        <activity android:name="yure.nip.launcher.activity.chainload.ChainLoadActivityHuge"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
             android:exported="true"
             android:launchMode="singleInstancePerTask"
@@ -178,7 +178,7 @@
             <meta-data android:name="com.oculus.vrshell.free_resizing_limits" android:value="300,2000,500,1000"/>
             <meta-data android:name="com.oculus.vrdesktop.control_bar_config" android:value="{'show_title':false, 'use_activity_label':true}"/>
         </activity>
-        <activity android:name=".activity.chainload.ChainLoadActivityPortrait"
+        <activity android:name="yure.nip.launcher.activity.chainload.ChainLoadActivityPortrait"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
             android:exported="true"
             android:launchMode="singleInstancePerTask"
@@ -191,7 +191,7 @@
             <meta-data android:name="com.oculus.vrshell.free_resizing_limits" android:value="300,2000,500,1000"/>
             <meta-data android:name="com.oculus.vrdesktop.control_bar_config" android:value="{'show_title':false, 'use_activity_label':true}"/>
         </activity>
-        <activity android:name=".activity.chainload.ChainLoadActivityWide"
+        <activity android:name="yure.nip.launcher.activity.chainload.ChainLoadActivityWide"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
             android:exported="true"
             android:launchMode="singleInstancePerTask"
@@ -207,13 +207,13 @@
 
         <!-- Service that provides/manages Launcher views -->
         <service
-            android:name=".LauncherService"
+            android:name="yure.nip.launcher.LauncherService"
             android:exported="true"
-            android:permission="com.threethan.launcher.start">
+            android:permission="yure.nip.launcher.start">
         </service>
 
         <!-- Intent received used to install shortcuts from other applications -->
-        <activity android:name=".activity.AddShortcutActivity"
+        <activity android:name="yure.nip.launcher.activity.AddShortcutActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.content.pm.action.CONFIRM_PIN_SHORTCUT" />
@@ -221,15 +221,15 @@
         </activity>
 
         <provider
-            android:name="com.threethan.launcher.provider.QuestAppMenuProvider"
+            android:name="yure.nip.launcher.provider.QuestAppMenuProvider"
             android:exported="true"
-            android:authorities="com.threethan.launcher.appMenuProvider"
+            android:authorities="yure.nip.launcher.appMenuProvider"
             android:grantUriPermissions="true"
             tools:ignore="ExportedContentProvider">
         </provider>
 
         <provider
-            android:name=".data.sync.SyncFileProvider"
+            android:name="yure.nip.launcher.data.sync.SyncFileProvider"
             android:authorities="${applicationId}.syncFileProvider"
             android:grantUriPermissions="true"
             android:exported="false"
@@ -240,7 +240,7 @@
         </provider>
 
         <receiver
-            android:name="com.threethan.launcher.PackageChangeReceiver"
+            android:name="yure.nip.launcher.PackageChangeReceiver"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.PACKAGE_ADDED"/>
@@ -251,14 +251,14 @@
         </receiver>
 
 
-        <activity android:name=".activity.SyncReceiveActivity"
+        <activity android:name="yure.nip.launcher.activity.SyncReceiveActivity"
             android:exported="true"
             android:theme="@style/ThemeOverlay.Standard">
             <layout android:defaultWidth="1024dp" android:defaultHeight="640dp" android:gravity="top|end" />
             <meta-data android:name="com.oculus.vrshell.supports_free_resizing" android:value="false"/>
 
             <intent-filter>
-                <action android:name="com.threethan.launcher.action.SYNC_SETTINGS" />
+                <action android:name="yure.nip.launcher.action.SYNC_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>

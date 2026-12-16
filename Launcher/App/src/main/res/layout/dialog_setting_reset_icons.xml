@@ -49,7 +49,7 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:id="@+id/clearCache"
             android:layout_width="match_parent"
             android:layout_height="40dp"
@@ -58,7 +58,7 @@
             android:nextFocusDown="@id/resortOnly"
             android:text="@string/clear_icons_clear_cache" />
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:id="@+id/clearAll"
             android:layout_width="match_parent"
             android:layout_height="40dp"
@@ -69,7 +69,7 @@
             android:nextFocusDown="@id/cancel"
             android:text="@string/clear_icons_clear_all" />
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:id="@+id/cancel"
             android:layout_width="match_parent"
             android:layout_height="40dp"

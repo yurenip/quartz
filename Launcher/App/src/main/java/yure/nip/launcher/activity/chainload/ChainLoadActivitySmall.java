@@ -1,0 +1,3 @@
+package yure.nip.launcher.activity.chainload;
+
+public class ChainLoadActivitySmall extends ChainLoadActivity { }

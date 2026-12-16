@@ -97,14 +97,14 @@
                 android:text="@string/addons_androidtv_alt_desc" />
         </LinearLayout>
 
-        <com.threethan.launchercore.view.LcButton
+        <yure.nip.launchercore.view.LcButton
             android:id="@+id/exitButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
             android:text="@string/addons_exit">
 
-        </com.threethan.launchercore.view.LcButton>
+        </yure.nip.launchercore.view.LcButton>
 
     </LinearLayout>
 </ScrollView>

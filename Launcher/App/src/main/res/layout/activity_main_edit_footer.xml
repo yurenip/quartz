@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.threethan.launchercore.view.LcBlurView xmlns:android="http://schemas.android.com/apk/res/android"
+<yure.nip.launchercore.view.LcBlurView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/editFooter"
     android:layout_width="match_parent"
@@ -129,4 +129,4 @@
         android:paddingEnd="10dp"
         android:textSize="16sp"
         tools:ignore="UseCompatTextViewDrawableXml" />
-</com.threethan.launchercore.view.LcBlurView>
+</yure.nip.launchercore.view.LcBlurView>
