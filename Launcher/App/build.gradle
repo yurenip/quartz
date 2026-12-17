@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace 'yure.nip.launcher'
+    namespace = 'yure.nip.launcher'
     compileSdk = 37
 
     defaultConfig {
@@ -18,16 +18,16 @@ android {
     }
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
     }
 
     buildTypes {
         release {
-            shrinkResources true
-            minifyEnabled true
+            shrinkResources = true
+            minifyEnabled = true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-            signingConfig signingConfigs.debug
+            signingConfig = signingConfigs.debug
         }
         debug {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
@@ -35,7 +35,7 @@ android {
     }
 
     lint {
-        abortOnError true
+        abortOnError = true
         disable 'Accessibility'
     }
 }
